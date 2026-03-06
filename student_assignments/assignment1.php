@@ -5,3 +5,11 @@
     // Opdracht 1: Toon alle namen van de personages uit de dataset.
     // Tip: Gebruik een foreach-loop.
     // Let op: '_feature_order' is geen personage.
+
+foreach ($characterDataset as $name => $data) {
+    if ($name == "_feature_order")
+    {
+        continue;
+    }
+    echo "personage genaamd: ".$name."<br>";
+}

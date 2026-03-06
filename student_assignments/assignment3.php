@@ -4,3 +4,13 @@
 
     // Opdracht 3: Toon alle personages die een vrouw zijn.
     // Tip: Loop door alle personages en controleer de 'woman' feature.
+
+foreach ($characterDataset as $name => $data) {
+    if ($name == "_feature_order")
+    {
+        continue;
+    }
+
+    if $woman
+    echo "personage genaamd: ".$name."<br>";
+}
