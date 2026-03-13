@@ -1,4 +1,5 @@
-<?php
+32
+.<?php
     require_once __DIR__ . '/../includes/load_data.php';
     $characterDataset = load_data();
 
